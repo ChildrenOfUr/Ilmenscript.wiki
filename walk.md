@@ -4,6 +4,9 @@ The walk block makes your character walk in the specified direction for the spec
 
 If no duration is specified, your character will walk for 1 second.
 
+***
+
+
 Block Definition:
 ```
 Blockly.Blocks['walk'] = {
