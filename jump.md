@@ -14,6 +14,7 @@ Blockly.Blocks['jump'] = {
         this.setNextStatement(true);
         this.setColour(160);
         this.setTooltip('Jumps once (triple jumps will still happen if you jump 3 times fast enough)');
+        this.setHelpUrl('https://github.com/ChildrenOfUr/Ilmenscript/wiki/jump');
     }
 };
 ```
