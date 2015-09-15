@@ -1,1 +1,1 @@
-Also see the [official Blockly wiki](https://github.com/google/blockly/wiki) for help on the Blockly core blocks (everything outside the Game category).
+Ilmenscript is based on [Google Blockly](https://developers.google.com/blockly/). Check the [official Blockly wiki](https://github.com/google/blockly/wiki) for help on the Blockly core blocks (everything outside of the Game category).
