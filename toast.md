@@ -20,7 +20,7 @@ Blockly.Blocks['toast'] = {
         this.setNextStatement(true);
         this.setColour(270);
         this.setTooltip('Add a message to your in-game notification panel');
-        this.setHelpUrl('https://github.com/ChildrenOfUr/Ilmenscript/wiki/jump');
+        this.setHelpUrl('https://github.com/ChildrenOfUr/Ilmenscript/wiki/toast');
     }
 };
 ```
