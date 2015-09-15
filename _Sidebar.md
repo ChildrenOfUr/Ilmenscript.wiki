@@ -1,1 +1,1 @@
-Also see the [Blockly wiki](https://github.com/google/blockly/wiki) for help on the Blockly core blocks (everything outside the Game category).
+Also see the [official Blockly wiki](https://github.com/google/blockly/wiki) for help on the Blockly core blocks (everything outside the Game category).
