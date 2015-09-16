@@ -22,7 +22,7 @@ Blockly.Blocks['jump'] = {
 Code Generator:
 ```
 Blockly.JavaScript['jump'] = function(block) {
-    return 'transmit("ilmenscript_jump");';
+    return 'transmit("ilmenscript_jump");\n';
 };
 ```
 
