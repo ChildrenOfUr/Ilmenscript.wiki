@@ -29,7 +29,7 @@ Code Generator:
 ```
 Blockly.JavaScript['toast'] = function(block) {
     var value_text = Blockly.JavaScript.valueToCode(block, 'text', Blockly.JavaScript.ORDER_ATOMIC);
-    return 'transmit("ilmenscript_toast", "' + value_text + '");';
+    return 'transmit("ilmenscript_toast", "' + value_text + '");\n';
 };
 ```
 
