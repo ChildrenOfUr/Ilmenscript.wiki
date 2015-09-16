@@ -1,1 +1,1 @@
-To request a custom block in the game, [contact us](http://childrenofur.com/help/#contact) with your idea.
+To request a custom block in the game, please [contact us](http://childrenofur.com/help/#contact). We'd love to hear your ideas!
