@@ -32,9 +32,9 @@ Blockly.JavaScript['walk'] = function(block) {
     var dropdown_direction = block.getFieldValue('direction');
     var value_length = Blockly.JavaScript.valueToCode(block, 'length', Blockly.JavaScript.ORDER_ATOMIC);
     if (value_length == '') {
-        return 'transmit("ilmenscript_walk' + dropdown_direction + '", 1);';
+        return 'transmit("ilmenscript_walk' + dropdown_direction + '", 1);\n';
     }
-    return 'transmit("ilmenscript_walk' + dropdown_direction + '", ' + value_length + ');';
+    return 'transmit("ilmenscript_walk' + dropdown_direction + '", ' + value_length + ');\n';
 };
 ```
 
